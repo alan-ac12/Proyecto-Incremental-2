@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHIMI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 id="Chimi">CHIMI</h1>
+
+    <img src="chimi.webp" alt="Chimi" title="Imagen de Chimi">
+
+    <h2 id="subtitulo">Esta pagina explicara lo mejor que hay: Un real Chimi</h2>
+
+
+    <p>Mi proyecto se basa en la creacion de una delicia dominicana, conocida a lo largo
+        del pais. Una receta sencilla pero deliciosa que te hara agua la boca solo de verlo,
+        cuando hay hambre eso resuelve y es facil de hacer.
+    </p>
+
+    <p>Historia del chimi dominicano </p>
+
+    <p>Cuentan que en la década de los 70 el Argentino Horacio Sánchez tenía en el malecón de Santo Domingo, un puesto
+        de choripanes aderezados con salsa chimuchurri argentina.
+
+        Luego el Argentino Juan Abrales, quien hoy es propietario del restaurante Asadero los Argentinos, un excelente
+        restaurante de carne a la parrilla, puso su puesto de choripanes y hamburguesas en Puerto Plata. Al dejar de
+        existir el puesto de Horacio, Juan decide poner su carrito en Santo Domingo.
+
+        Las personas se acostumbraron a pedirlos como sandwich de chimichurri, luego se acortó a chimichurri y ya hoy en
+        día se ha acortado aún más hasta terminar en solo chimi.
+
+        Esta es una versión de su origen, aunque no esta demostrada al ciento por ciento.</p>
+
+    <p>A continuacion una lista de ingredientes:</p>
+
+    <ul>
+        <li>1 lb Carne de res molida</li>
+        <li>1 lb Longaniza de cerdo cruda</li>
+        <li>3 Cucharadas Ajo molido o pasta de ajo</li>
+        <li>1/2 Cucharada Sazón completo</li>
+        <li>1.5 Cucharadas Orégano molido</li>
+        <li>1 Cucharada Humo líquido (opcional)</li>
+        <li>1 Remolacha pequeña rallada por el lado pequeño del rallador (5 oz)</li>
+        <li>10 Gotas Colorante rojo (opcional, pero recomendado)</li>
+    </ul>
+
+    <h3>Caracteristicas de un chimi</h3>
+    <table>
+        <tr>
+            <th>Pan</th>
+            <th>Carne</th>
+            <th>Ensalada</th>
+        </tr>
+        <tr>
+            <td>De Agua</td>
+            <td>Res</td>
+            <td>Repollo</td>
+        </tr>
+        <tr>
+            <td>De Hamburguesa</td>
+            <td>Cerdo</td>
+            <td>Lechuga</td>
+        </tr>
+    </table>
+
+    <p><a href="https://www.youtube.com/watch?v=fbuA8MJ88D4&ab_channel=chefjulird">Link de Video Para la
+            Preparacion:</a></p>
+
+
+    <h3>Que te parece esta receta?</h3>
+
+    <div class="formulario-contenedor">
+        <div id="mensaje" class="oculto"></div>
+
+        <form id="formularioComentarios"  action="https://formspree.io/f/mgvpjlzj"
+         method="POST">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo">Correo:</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="comentario">Comentario:</label>
+            <textarea id="comentario" name="comentario" rows="4" required></textarea>
+
+            <button type="submit" id="btnEnviar">Enviar</button>
+
+        </form>
+    </div>
+
+    <div class="comentarios-section">
+        <h3>Comentarios de Nuestros Visitantes</h3>
+        <div id="listaComentarios">
+        </div>
+    </div>
+
+
+</body>
+
+</html>
